@@ -1,0 +1,7 @@
+Model,Metric,Value
+RF Regressor,MAE (kWh),7.278
+RF Regressor,RMSE (kWh),16.478
+RF Regressor,R²,0.687
+Isolation Forest,Precision,0.0
+Isolation Forest,Recall,0.0
+Isolation Forest,F1,0.0

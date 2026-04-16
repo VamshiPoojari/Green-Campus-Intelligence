@@ -1,0 +1,68 @@
+# ============================================================
+# GREENCAMPUS — REQUIREMENTS & RUN INSTRUCTIONS
+# ============================================================
+
+# requirements.txt
+# pip install -r requirements.txt
+
+pandas==2.2.2
+numpy==1.26.4
+scikit-learn==1.4.2
+matplotlib==3.8.4
+plotly==5.22.0
+streamlit==1.35.0
+openpyxl==3.1.2
+joblib==1.4.2
+tabulate==0.9.0        # for .to_markdown() in report generator
+
+# ============================================================
+# HOW TO RUN — IN ORDER
+# ============================================================
+#
+# 1. Install dependencies
+#    pip install -r requirements.txt
+#
+# 2. Place GreenCampus_Dataset.xlsx in the project root
+#
+# 3. Run phases in sequence:
+#    python phase1_data_processing.py
+#    python phase2_ml_models.py
+#    python phase3_recommendation_engine.py
+#    python phase5_insight_report.py   # generates the .md report
+#
+# 4. Launch the dashboard:
+#    streamlit run phase4_dashboard.py
+#    → Opens at http://localhost:8501
+#
+# ============================================================
+# FOLDER STRUCTURE AFTER ALL PHASES RUN
+# ============================================================
+#
+# project/
+# ├── GreenCampus_Dataset.xlsx        ← your dataset
+# ├── phase1_data_processing.py
+# ├── phase2_ml_models.py
+# ├── phase3_recommendation_engine.py
+# ├── phase4_dashboard.py
+# ├── phase5_insight_report.py
+# ├── requirements.txt
+# └── outputs/
+#     ├── processed_data.csv           ← ML-ready dataset
+#     ├── anomalies_clean.csv
+#     ├── energy_scores.csv
+#     ├── cost_savings_report.csv
+#     ├── recommendations.json
+#     ├── model_results.csv
+#     ├── GreenCampus_Insight_Report.md
+#     ├── models/
+#     │   ├── rf_regressor.pkl
+#     │   ├── isolation_forest.pkl
+#     │   ├── rf_classifier.pkl
+#     │   ├── rf_anomaly_type.pkl
+#     │   └── le_anomaly_type.pkl
+#     └── plots/
+#         ├── feature_importance.png
+#         ├── actual_vs_predicted.png
+#         └── anomaly_timeline.png
+#
+# ============================================================

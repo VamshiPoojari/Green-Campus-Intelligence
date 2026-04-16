@@ -1,0 +1,6 @@
+Category,Annual_Saving_INR,Notes,Action
+After-hours wastage (Lecture Halls),15999,60% reducible with automation,Install motion-sensor lighting + auto AC shutoff after 10pm
+Anomaly / fault related excess cost,318157,Early detection & maintenance,Deploy real-time anomaly alert system; maintenance SLA < 24h
+Off-peak load shifting (Hostels),364364,Time-of-use tariff optimisation,Schedule laundry / water heating to 11pm–5am window
+Old building (Gargi) inefficiency,293586,Upgrade / insulation improvements,Insulate walls + replace legacy ACs in Gargi_LecHall
+Behavioural change (5% reduction via dashboard),2177765,Dashboard awareness effect,Display live energy scores on corridor screens; monthly competition

@@ -1,0 +1,504 @@
+{
+  "generated_at": "2026-04-16T00:13:00.873146",
+  "total_annual_saving_inr": 3169871,
+  "co2_saved_tonnes": 15.5,
+  "trees_equivalent": 738,
+  "savings_breakdown": [
+    {
+      "Category": "After-hours wastage (Lecture Halls)",
+      "Annual_Saving_INR": 15999,
+      "Notes": "60% reducible with automation",
+      "Action": "Install motion-sensor lighting + auto AC shutoff after 10pm"
+    },
+    {
+      "Category": "Anomaly / fault related excess cost",
+      "Annual_Saving_INR": 318157,
+      "Notes": "Early detection & maintenance",
+      "Action": "Deploy real-time anomaly alert system; maintenance SLA < 24h"
+    },
+    {
+      "Category": "Off-peak load shifting (Hostels)",
+      "Annual_Saving_INR": 364364,
+      "Notes": "Time-of-use tariff optimisation",
+      "Action": "Schedule laundry / water heating to 11pm\u20135am window"
+    },
+    {
+      "Category": "Old building (Gargi) inefficiency",
+      "Annual_Saving_INR": 293586,
+      "Notes": "Upgrade / insulation improvements",
+      "Action": "Insulate walls + replace legacy ACs in Gargi_LecHall"
+    },
+    {
+      "Category": "Behavioural change (5% reduction via dashboard)",
+      "Annual_Saving_INR": 2177765,
+      "Notes": "Dashboard awareness effect",
+      "Action": "Display live energy scores on corridor screens; monthly competition"
+    }
+  ],
+  "anomaly_alerts": [
+    {
+      "severity": "HIGH",
+      "building": "APJ_LecHall",
+      "timestamp": "2025-02-18 11:00:00",
+      "anomaly_type": "Unauthorized Usage",
+      "observed_kwh": 476.0,
+      "expected_kwh": 118.01,
+      "excess_kwh": 357.99,
+      "excess_cost_inr": 2684.96,
+      "alert_message": "[HIGH] APJ_LecHall | 2025-02-18 11:00 | Type: Unauthorized Usage | Observed: 476.0 kWh | Expected: 118.0 kWh | Excess cost: \u20b92,684.96"
+    },
+    {
+      "severity": "MEDIUM",
+      "building": "APJ_LecHall",
+      "timestamp": "2025-02-22 17:00:00",
+      "anomaly_type": "Faulty Equipment",
+      "observed_kwh": 14.51,
+      "expected_kwh": 3.69,
+      "excess_kwh": 10.82,
+      "excess_cost_inr": 81.14,
+      "alert_message": "[MEDIUM] APJ_LecHall | 2025-02-22 17:00 | Type: Faulty Equipment | Observed: 14.5 kWh | Expected: 3.7 kWh | Excess cost: \u20b981.14"
+    },
+    {
+      "severity": "MEDIUM",
+      "building": "APJ_LecHall",
+      "timestamp": "2025-02-25 04:00:00",
+      "anomaly_type": "Faulty Equipment",
+      "observed_kwh": 26.4,
+      "expected_kwh": 9.18,
+      "excess_kwh": 17.22,
+      "excess_cost_inr": 129.15,
+      "alert_message": "[MEDIUM] APJ_LecHall | 2025-02-25 04:00 | Type: Faulty Equipment | Observed: 26.4 kWh | Expected: 9.2 kWh | Excess cost: \u20b9129.15"
+    },
+    {
+      "severity": "HIGH",
+      "building": "APJ_LecHall",
+      "timestamp": "2025-02-26 10:00:00",
+      "anomaly_type": "Faulty Equipment",
+      "observed_kwh": 364.32,
+      "expected_kwh": 111.74,
+      "excess_kwh": 252.57,
+      "excess_cost_inr": 1894.31,
+      "alert_message": "[HIGH] APJ_LecHall | 2025-02-26 10:00 | Type: Faulty Equipment | Observed: 364.3 kWh | Expected: 111.7 kWh | Excess cost: \u20b91,894.31"
+    },
+    {
+      "severity": "MEDIUM",
+      "building": "APJ_LecHall",
+      "timestamp": "2025-03-02 07:00:00",
+      "anomaly_type": "Meter Error",
+      "observed_kwh": 1.04,
+      "expected_kwh": 0.25,
+      "excess_kwh": 0.8,
+      "excess_cost_inr": 5.96,
+      "alert_message": "[MEDIUM] APJ_LecHall | 2025-03-02 07:00 | Type: Meter Error | Observed: 1.0 kWh | Expected: 0.2 kWh | Excess cost: \u20b95.96"
+    },
+    {
+      "severity": "HIGH",
+      "building": "APJ_LecHall",
+      "timestamp": "2025-03-26 17:00:00",
+      "anomaly_type": "Faulty Equipment",
+      "observed_kwh": 359.82,
+      "expected_kwh": 113.39,
+      "excess_kwh": 246.44,
+      "excess_cost_inr": 1848.27,
+      "alert_message": "[HIGH] APJ_LecHall | 2025-03-26 17:00 | Type: Faulty Equipment | Observed: 359.8 kWh | Expected: 113.4 kWh | Excess cost: \u20b91,848.27"
+    },
+    {
+      "severity": "MEDIUM",
+      "building": "APJ_LecHall",
+      "timestamp": "2025-04-09 02:00:00",
+      "anomaly_type": "Faulty Equipment",
+      "observed_kwh": 27.21,
+      "expected_kwh": 6.62,
+      "excess_kwh": 20.59,
+      "excess_cost_inr": 154.39,
+      "alert_message": "[MEDIUM] APJ_LecHall | 2025-04-09 02:00 | Type: Faulty Equipment | Observed: 27.2 kWh | Expected: 6.6 kWh | Excess cost: \u20b9154.39"
+    },
+    {
+      "severity": "MEDIUM",
+      "building": "APJ_LecHall",
+      "timestamp": "2025-04-09 04:00:00",
+      "anomaly_type": "Meter Error",
+      "observed_kwh": 35.98,
+      "expected_kwh": 11.01,
+      "excess_kwh": 24.98,
+      "excess_cost_inr": 187.31,
+      "alert_message": "[MEDIUM] APJ_LecHall | 2025-04-09 04:00 | Type: Meter Error | Observed: 36.0 kWh | Expected: 11.0 kWh | Excess cost: \u20b9187.31"
+    },
+    {
+      "severity": "MEDIUM",
+      "building": "APJ_LecHall",
+      "timestamp": "2025-05-26 16:00:00",
+      "anomaly_type": "Faulty Equipment",
+      "observed_kwh": 10.44,
+      "expected_kwh": 3.29,
+      "excess_kwh": 7.14,
+      "excess_cost_inr": 53.55,
+      "alert_message": "[MEDIUM] APJ_LecHall | 2025-05-26 16:00 | Type: Faulty Equipment | Observed: 10.4 kWh | Expected: 3.3 kWh | Excess cost: \u20b953.55"
+    },
+    {
+      "severity": "MEDIUM",
+      "building": "APJ_LecHall",
+      "timestamp": "2025-05-31 23:00:00",
+      "anomaly_type": "Meter Error",
+      "observed_kwh": 0.5,
+      "expected_kwh": 0.12,
+      "excess_kwh": 0.38,
+      "excess_cost_inr": 2.81,
+      "alert_message": "[MEDIUM] APJ_LecHall | 2025-05-31 23:00 | Type: Meter Error | Observed: 0.5 kWh | Expected: 0.1 kWh | Excess cost: \u20b92.81"
+    },
+    {
+      "severity": "MEDIUM",
+      "building": "APJ_LecHall",
+      "timestamp": "2025-06-20 11:00:00",
+      "anomaly_type": "Faulty Equipment",
+      "observed_kwh": 15.62,
+      "expected_kwh": 4.58,
+      "excess_kwh": 11.05,
+      "excess_cost_inr": 82.86,
+      "alert_message": "[MEDIUM] APJ_LecHall | 2025-06-20 11:00 | Type: Faulty Equipment | Observed: 15.6 kWh | Expected: 4.6 kWh | Excess cost: \u20b982.86"
+    },
+    {
+      "severity": "MEDIUM",
+      "building": "APJ_LecHall",
+      "timestamp": "2025-06-26 19:00:00",
+      "anomaly_type": "Meter Error",
+      "observed_kwh": 5.33,
+      "expected_kwh": 1.47,
+      "excess_kwh": 3.86,
+      "excess_cost_inr": 28.96,
+      "alert_message": "[MEDIUM] APJ_LecHall | 2025-06-26 19:00 | Type: Meter Error | Observed: 5.3 kWh | Expected: 1.5 kWh | Excess cost: \u20b928.96"
+    },
+    {
+      "severity": "MEDIUM",
+      "building": "APJ_LecHall",
+      "timestamp": "2025-06-28 17:00:00",
+      "anomaly_type": "Meter Error",
+      "observed_kwh": 0.6,
+      "expected_kwh": 0.14,
+      "excess_kwh": 0.46,
+      "excess_cost_inr": 3.42,
+      "alert_message": "[MEDIUM] APJ_LecHall | 2025-06-28 17:00 | Type: Meter Error | Observed: 0.6 kWh | Expected: 0.1 kWh | Excess cost: \u20b93.42"
+    },
+    {
+      "severity": "MEDIUM",
+      "building": "APJ_LecHall",
+      "timestamp": "2025-07-10 22:00:00",
+      "anomaly_type": "Faulty Equipment",
+      "observed_kwh": 1.89,
+      "expected_kwh": 0.73,
+      "excess_kwh": 1.16,
+      "excess_cost_inr": 8.73,
+      "alert_message": "[MEDIUM] APJ_LecHall | 2025-07-10 22:00 | Type: Faulty Equipment | Observed: 1.9 kWh | Expected: 0.7 kWh | Excess cost: \u20b98.73"
+    },
+    {
+      "severity": "MEDIUM",
+      "building": "APJ_LecHall",
+      "timestamp": "2025-07-17 03:00:00",
+      "anomaly_type": "Faulty Equipment",
+      "observed_kwh": 21.67,
+      "expected_kwh": 5.97,
+      "excess_kwh": 15.7,
+      "excess_cost_inr": 117.75,
+      "alert_message": "[MEDIUM] APJ_LecHall | 2025-07-17 03:00 | Type: Faulty Equipment | Observed: 21.7 kWh | Expected: 6.0 kWh | Excess cost: \u20b9117.75"
+    },
+    {
+      "severity": "HIGH",
+      "building": "APJ_LecHall",
+      "timestamp": "2025-07-21 16:00:00",
+      "anomaly_type": "Meter Error",
+      "observed_kwh": 444.86,
+      "expected_kwh": 153.87,
+      "excess_kwh": 290.99,
+      "excess_cost_inr": 2182.39,
+      "alert_message": "[HIGH] APJ_LecHall | 2025-07-21 16:00 | Type: Meter Error | Observed: 444.9 kWh | Expected: 153.9 kWh | Excess cost: \u20b92,182.39"
+    },
+    {
+      "severity": "MEDIUM",
+      "building": "APJ_LecHall",
+      "timestamp": "2025-07-27 00:00:00",
+      "anomaly_type": "Faulty Equipment",
+      "observed_kwh": 1.18,
+      "expected_kwh": 0.47,
+      "excess_kwh": 0.71,
+      "excess_cost_inr": 5.31,
+      "alert_message": "[MEDIUM] APJ_LecHall | 2025-07-27 00:00 | Type: Faulty Equipment | Observed: 1.2 kWh | Expected: 0.5 kWh | Excess cost: \u20b95.31"
+    },
+    {
+      "severity": "HIGH",
+      "building": "APJ_LecHall",
+      "timestamp": "2025-07-28 17:00:00",
+      "anomaly_type": "Faulty Equipment",
+      "observed_kwh": 530.23,
+      "expected_kwh": 124.96,
+      "excess_kwh": 405.27,
+      "excess_cost_inr": 3039.52,
+      "alert_message": "[HIGH] APJ_LecHall | 2025-07-28 17:00 | Type: Faulty Equipment | Observed: 530.2 kWh | Expected: 125.0 kWh | Excess cost: \u20b93,039.52"
+    },
+    {
+      "severity": "MEDIUM",
+      "building": "APJ_LecHall",
+      "timestamp": "2025-08-18 04:00:00",
+      "anomaly_type": "Meter Error",
+      "observed_kwh": 22.15,
+      "expected_kwh": 5.94,
+      "excess_kwh": 16.21,
+      "excess_cost_inr": 121.58,
+      "alert_message": "[MEDIUM] APJ_LecHall | 2025-08-18 04:00 | Type: Meter Error | Observed: 22.2 kWh | Expected: 5.9 kWh | Excess cost: \u20b9121.58"
+    },
+    {
+      "severity": "HIGH",
+      "building": "APJ_LecHall",
+      "timestamp": "2025-08-22 18:00:00",
+      "anomaly_type": "Faulty Equipment",
+      "observed_kwh": 240.46,
+      "expected_kwh": 58.75,
+      "excess_kwh": 181.71,
+      "excess_cost_inr": 1362.83,
+      "alert_message": "[HIGH] APJ_LecHall | 2025-08-22 18:00 | Type: Faulty Equipment | Observed: 240.5 kWh | Expected: 58.7 kWh | Excess cost: \u20b91,362.83"
+    }
+  ],
+  "energy_scores": [
+    {
+      "Building": "Gargi_LecHall",
+      "Energy_Score": 89.5,
+      "Grade": "A",
+      "Waste_Ratio": 0.06107854910992685,
+      "Anomaly_Rate": 0.0,
+      "Peak_norm": 0.29903144221224626,
+      "Anom_norm": 0.0
+    },
+    {
+      "Building": "EWS",
+      "Energy_Score": 78.2,
+      "Grade": "B",
+      "Waste_Ratio": 0.5326679475072454,
+      "Anomaly_Rate": 0.0,
+      "Peak_norm": 0.0,
+      "Anom_norm": 0.0
+    },
+    {
+      "Building": "Himalaya_Bhawan",
+      "Energy_Score": 73.0,
+      "Grade": "B",
+      "Waste_Ratio": 0.5720596009650953,
+      "Anomaly_Rate": 0.0,
+      "Peak_norm": 0.09766694724396273,
+      "Anom_norm": 0.0
+    },
+    {
+      "Building": "Azad_Bhawan",
+      "Energy_Score": 64.3,
+      "Grade": "C",
+      "Waste_Ratio": 0.47866768702436896,
+      "Anomaly_Rate": 0.0,
+      "Peak_norm": 0.4689479789251366,
+      "Anom_norm": 0.0
+    },
+    {
+      "Building": "Sarojini_Bhawan",
+      "Energy_Score": 60.3,
+      "Grade": "C",
+      "Waste_Ratio": 0.5575401575196761,
+      "Anomaly_Rate": 0.003367003367003367,
+      "Peak_norm": 0.1339051148488536,
+      "Anom_norm": 0.303030303030303
+    },
+    {
+      "Building": "Rajiv_Bhawan",
+      "Energy_Score": 55.3,
+      "Grade": "C",
+      "Waste_Ratio": 0.5643211532993052,
+      "Anomaly_Rate": 0.003355704697986577,
+      "Peak_norm": 0.26773297120302575,
+      "Anom_norm": 0.30201342281879195
+    },
+    {
+      "Building": "Ravindra_Bhawan",
+      "Energy_Score": 53.5,
+      "Grade": "C",
+      "Waste_Ratio": 0.4857275156163098,
+      "Anomaly_Rate": 0.003278688524590164,
+      "Peak_norm": 0.4305068660921657,
+      "Anom_norm": 0.29508196721311475
+    },
+    {
+      "Building": "Ganga_Bhawan",
+      "Energy_Score": 50.7,
+      "Grade": "C",
+      "Waste_Ratio": 0.5386794640447424,
+      "Anomaly_Rate": 0.0,
+      "Peak_norm": 0.778031766781313,
+      "Anom_norm": 0.0
+    },
+    {
+      "Building": "Cautley_Bhawan",
+      "Energy_Score": 48.1,
+      "Grade": "D",
+      "Waste_Ratio": 0.5197199806186461,
+      "Anomaly_Rate": 0.006493506493506494,
+      "Peak_norm": 0.21058348887223088,
+      "Anom_norm": 0.5844155844155844
+    },
+    {
+      "Building": "Govind_Bhawan",
+      "Energy_Score": 44.6,
+      "Grade": "D",
+      "Waste_Ratio": 0.5612714607374509,
+      "Anomaly_Rate": 0.003436426116838488,
+      "Peak_norm": 0.5710357030935004,
+      "Anom_norm": 0.3092783505154639
+    },
+    {
+      "Building": "APJ_LecHall",
+      "Energy_Score": 43.5,
+      "Grade": "D",
+      "Waste_Ratio": 0.06050887432339945,
+      "Anomaly_Rate": 0.006968641114982578,
+      "Peak_norm": 0.8980767194449243,
+      "Anom_norm": 0.627177700348432
+    },
+    {
+      "Building": "Kasturba_Bhawan",
+      "Energy_Score": 41.5,
+      "Grade": "D",
+      "Waste_Ratio": 0.5512948857986308,
+      "Anomaly_Rate": 0.003257328990228013,
+      "Peak_norm": 0.6902484357747517,
+      "Anom_norm": 0.2931596091205212
+    },
+    {
+      "Building": "Vigyan_Bhawan",
+      "Energy_Score": 38.4,
+      "Grade": "D",
+      "Waste_Ratio": 0.6028524799665886,
+      "Anomaly_Rate": 0.003257328990228013,
+      "Peak_norm": 0.7097143728030563,
+      "Anom_norm": 0.2931596091205212
+    },
+    {
+      "Building": "RKB",
+      "Energy_Score": 27.5,
+      "Grade": "D",
+      "Waste_Ratio": 0.5065253987098988,
+      "Anomaly_Rate": 0.006734006734006734,
+      "Peak_norm": 0.7905010430394902,
+      "Anom_norm": 0.606060606060606
+    },
+    {
+      "Building": "Rajendra_Bhawan",
+      "Energy_Score": 21.8,
+      "Grade": "D",
+      "Waste_Ratio": 0.4162222025037888,
+      "Anomaly_Rate": 0.007434944237918215,
+      "Peak_norm": 1.0,
+      "Anom_norm": 0.6691449814126393
+    },
+    {
+      "Building": "Jawahar_Bhawan",
+      "Energy_Score": 19.8,
+      "Grade": "D",
+      "Waste_Ratio": 0.5259379904830713,
+      "Anomaly_Rate": 0.011111111111111112,
+      "Peak_norm": 0.5352354481574084,
+      "Anom_norm": 1.0
+    }
+  ],
+  "off_peak_recommendations": [
+    {
+      "building": "APJ_LecHall",
+      "peak_avg_kwh": 70.57,
+      "offpeak_avg_kwh": 4.27,
+      "annual_saving_inr": 217803
+    },
+    {
+      "building": "Azad_Bhawan",
+      "peak_avg_kwh": 57.81,
+      "offpeak_avg_kwh": 27.67,
+      "annual_saving_inr": 99009
+    },
+    {
+      "building": "Cautley_Bhawan",
+      "peak_avg_kwh": 50.13,
+      "offpeak_avg_kwh": 26.05,
+      "annual_saving_inr": 79093
+    },
+    {
+      "building": "EWS",
+      "peak_avg_kwh": 43.87,
+      "offpeak_avg_kwh": 23.37,
+      "annual_saving_inr": 67348
+    },
+    {
+      "building": "Ganga_Bhawan",
+      "peak_avg_kwh": 67.0,
+      "offpeak_avg_kwh": 36.09,
+      "annual_saving_inr": 101539
+    },
+    {
+      "building": "Gargi_LecHall",
+      "peak_avg_kwh": 52.76,
+      "offpeak_avg_kwh": 3.22,
+      "annual_saving_inr": 162734
+    },
+    {
+      "building": "Govind_Bhawan",
+      "peak_avg_kwh": 60.85,
+      "offpeak_avg_kwh": 34.15,
+      "annual_saving_inr": 87696
+    },
+    {
+      "building": "Himalaya_Bhawan",
+      "peak_avg_kwh": 46.77,
+      "offpeak_avg_kwh": 26.76,
+      "annual_saving_inr": 65754
+    },
+    {
+      "building": "Jawahar_Bhawan",
+      "peak_avg_kwh": 59.78,
+      "offpeak_avg_kwh": 31.44,
+      "annual_saving_inr": 93101
+    },
+    {
+      "building": "Kasturba_Bhawan",
+      "peak_avg_kwh": 64.39,
+      "offpeak_avg_kwh": 35.5,
+      "annual_saving_inr": 94915
+    },
+    {
+      "building": "RKB",
+      "peak_avg_kwh": 67.37,
+      "offpeak_avg_kwh": 34.13,
+      "annual_saving_inr": 109217
+    },
+    {
+      "building": "Rajendra_Bhawan",
+      "peak_avg_kwh": 73.6,
+      "offpeak_avg_kwh": 30.64,
+      "annual_saving_inr": 141149
+    },
+    {
+      "building": "Rajiv_Bhawan",
+      "peak_avg_kwh": 51.83,
+      "offpeak_avg_kwh": 29.25,
+      "annual_saving_inr": 74180
+    },
+    {
+      "building": "Ravindra_Bhawan",
+      "peak_avg_kwh": 56.67,
+      "offpeak_avg_kwh": 27.53,
+      "annual_saving_inr": 95738
+    },
+    {
+      "building": "Sarojini_Bhawan",
+      "peak_avg_kwh": 47.85,
+      "offpeak_avg_kwh": 26.68,
+      "annual_saving_inr": 69551
+    },
+    {
+      "building": "Vigyan_Bhawan",
+      "peak_avg_kwh": 64.97,
+      "offpeak_avg_kwh": 39.17,
+      "annual_saving_inr": 84764
+    }
+  ]
+}

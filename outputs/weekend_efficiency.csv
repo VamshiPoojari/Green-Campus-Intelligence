@@ -1,0 +1,17 @@
+Building,Building_Type,Weekday_Avg_kWh,Weekend_Avg_kWh,Weekend_Efficiency_Ratio,Flag,Status
+APJ_LecHall,lecture_hall,58.28028037383177,2.9446986301369864,0.051,False,✅ Good weekend reduction
+Azad_Bhawan,boys_hostel,41.97033854166667,36.125712765957445,0.861,True,⚠️ Insufficient weekend drop (<70%)
+Cautley_Bhawan,boys_hostel,37.63867699115045,27.759682926829267,0.738,True,⚠️ Insufficient weekend drop (<70%)
+EWS,boys_hostel,32.09585142857143,29.773763157894738,0.928,True,⚠️ Insufficient weekend drop (<70%)
+Ganga_Bhawan,boys_hostel,49.02873821989529,39.25860869565217,0.801,True,⚠️ Insufficient weekend drop (<70%)
+Gargi_LecHall,lecture_hall,43.79649047619048,2.6191232876712327,0.06,False,✅ Good weekend reduction
+Govind_Bhawan,boys_hostel,49.501693396226415,34.89463291139241,0.705,True,⚠️ Insufficient weekend drop (<70%)
+Himalaya_Bhawan,girls_hostel,36.6107247706422,36.38582926829268,0.994,True,⚠️ Insufficient weekend drop (<70%)
+Jawahar_Bhawan,boys_hostel,46.361712041884815,38.82415189873418,0.837,True,⚠️ Insufficient weekend drop (<70%)
+Kasturba_Bhawan,girls_hostel,46.50594230769231,37.52221212121212,0.807,True,⚠️ Insufficient weekend drop (<70%)
+RKB,boys_hostel,50.32489162561576,42.160585106382975,0.838,True,⚠️ Insufficient weekend drop (<70%)
+Rajendra_Bhawan,boys_hostel,51.04320634920634,39.478750000000005,0.773,True,⚠️ Insufficient weekend drop (<70%)
+Rajiv_Bhawan,boys_hostel,39.22489705882353,31.297319148936168,0.798,True,⚠️ Insufficient weekend drop (<70%)
+Ravindra_Bhawan,boys_hostel,38.279960396039606,29.9604854368932,0.783,True,⚠️ Insufficient weekend drop (<70%)
+Sarojini_Bhawan,girls_hostel,38.23091878172589,33.14386,0.867,True,⚠️ Insufficient weekend drop (<70%)
+Vigyan_Bhawan,coed_hostel,51.78286341463414,49.199882352941174,0.95,True,⚠️ Insufficient weekend drop (<70%)
